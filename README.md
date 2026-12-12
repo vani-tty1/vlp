@@ -23,12 +23,10 @@ vlp is available at the [AUR](https://aur.archlinux.org/packages/vlp),
 or you can install using the `install` target in the [Makefile](Makefile)
 
 ## Building
- 
-Requires `meson`, `ninja`, and `zlib`.
- 
+
+Requires a Rust toolchain (`cargo`).
+
 ```
-meson setup build
-meson compile -C build
+cargo build --release
 ```
 
->NOTE: See the [Makefile](Makefile) for more build options
